@@ -1,0 +1,286 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    padding: 0px;
+    margin: 0;
+}
+.fade-bg {
+    background: linear-gradient(to bottom, #24d5db 0%, #ffffff 100%);
+    /* Adjust colors as needed */
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.top {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    animation: bounce 2s ease-in-out forwards;
+}
+.logo {
+    background-image: url(shopify.png);
+    background-size: cover;
+    width: 70px;
+    height: 70px;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+.toptext {
+    text-align: center;
+    font-size: 60px;
+    transform: scaleY(0);
+    opacity: 0;
+    animation: expandTopText 1s cubic-bezier(0.4, 0, 0.2, 1)  forwards;
+}
+@keyframes expandTopText {
+    to {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+.email {
+    display: flex;
+    justify-self: center;
+    position: relative;
+}
+.email input {
+    height: 50px;
+    width: 300px;
+    color: black;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    padding-left: 8px;
+    padding-right: 120px;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+.emailbut {
+    position: absolute;
+    right: 7px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    /* z-index: 1; */
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 150px;
+    font-size: 18px;
+    border: 2px solid rgba(0, 0, 0, 0.432);
+    border-radius: 25px;
+}
+.email input:focus-within {
+    border: 2px solid rgb(0, 255, 115);
+    outline: 2px solid rgb(0, 162, 255);
+    outline-offset: 2px;
+}
+button:hover {
+    background-color: rgba(0, 0, 0, 0.788);
+}
+.trytext {
+    color: rgba(0, 0, 0, 0.753);
+    justify-self: center;
+    text-align: center;
+    width: 500px;
+    margin-top: 30px;
+}
+.logos {
+    display: flex;
+    justify-self: center;
+    flex-wrap: wrap;
+    animation: moveLeftRight 1.5s linear infinite alternate;
+}
+@keyframes moveLeftRight {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(100px);
+    }
+}
+.image {
+    background-size: contain;
+    margin-top: 20px;
+    width: 180px;
+    height: 80px;
+}
+.minkoff {
+    background-size: cover;
+    width: 180px;
+    height: 80px;
+    justify-self: center;
+}
+.heroimg {
+    background-size: cover;
+    width: 500px;
+    height: 500px;
+    justify-self: center;
+    animation: bounce 2s ease-in-out forwards;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+.ads {
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+    perspective: 800px;
+    width: 95%;
+    
+}
+.ad {
+    width: 500px;
+    height: 500px;
+    border: 2px solid rgba(128, 128, 128, 0.342);
+    border-radius: 20px;
+    margin-left: 50px;
+    perspective: 800px;
+    justify-content: space-between;
+    box-shadow: 0 10px 10px -2px rgba(0, 0, 0, 0.1);
+    transition: all linear 0.3s;
+}
+.ad:hover {
+    transform: translateZ(20px);
+    box-shadow: 5px 10px 10px 2px rgba(0, 0, 0, 0.1);
+}
+.ad1 {
+    background-size: contain;
+    width: 400px;
+    height: 280px;
+    margin-top: 50px;
+    justify-self: center;
+}
+.custom {
+    font-size: 35px;
+    margin-left: 40px;
+}
+.subtext {
+    color: rgba(0, 0, 0, 0.452);
+    width: 350px;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -25px;
+}
+.ad2 {
+    background-size: contain;
+    width: 400px;
+    height: 240px;
+    margin-top: 50px;
+    justify-self: center;
+}
+.ad3 {
+    background-size: contain;
+    width: 400px;
+    height: 240px;
+    margin-top: 50px;
+    justify-self: center;
+}
+.herotext {
+    width: 700px;
+    height: 300px;
+    justify-self: center;
+    text-align: center;
+}
+.better {
+    font-size: 50px;
+}
+.lowerhero {
+    font-size: 25px;
+    color: rgba(0, 0, 0, 0.596);
+    margin-top: -15px;
+}
+.green {
+    background-color: #054a49;
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dreams {
+    font-size: 60px;
+}
+.footer {
+    width: 70%;
+    height: 980px;
+    justify-self: center;
+}
+.faq {
+    font-size: 50px;
+    margin-left: 40px;
+}
+.foot {
+    width: 70%;
+    height: 650px;
+    /* background-color: yellow; */
+    justify-self: center;
+}
+.footcon {
+    font-size: 30px;
+}
+.con {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    position: relative; 
+}
+
+#plus {
+    display: flex;
+    position: absolute;  
+    right: 0;             
+}
+.footlink {
+    width: 40%;
+    height: 5%;
+    display: flex;
+    justify-self: end;
+    align-self: flex-end;
+    justify-content: center;
+    align-items: center;
+}
+.footlinks {
+    width: 100%;
+    height: 50%;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+a {
+    color: black;
+}
+a:hover {
+    color: rgba(0, 0, 0, 0.644);
+    text-decoration: none;
+}
+@media screen and (max-width: 1400px)
+   {
+    .ads {
+        flex-wrap: wrap;
+        align-content: space-evenly;
+    }
+    #plus {
+        margin-top: 50px;
+    }
+    .footlink {
+        width: 80%;
+    }
+   }

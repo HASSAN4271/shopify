@@ -1,0 +1,112 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    padding: 0px;
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 95vh;   
+    background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(100,220,150,0.2));
+}
+.outerbox {
+    background-color: white;
+    height: 550px;
+    width: 500px;
+    border-radius: 15px;
+}
+.logo {
+    background-image: url(logo\ login.svg);
+    background-size: contain;
+    width: 100px;
+    height: 30px;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.continue {
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.email {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.emailinput {
+    width: 350px;
+    height: 40px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.438);
+    padding: 8px 100px 8px 8px;
+}
+.change-email {
+    position: absolute;
+    right: 25px;
+    top: 55%;
+    color: rgba(0, 4, 255, 0.705);
+    text-decoration: none;
+    font-size: 17px;
+    cursor: pointer;
+}
+.emailinput:focus-within {
+    outline: 2px solid rgb(0, 153, 255);
+    outline-offset: 2px;
+}
+.pass {
+    margin-left: 20px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.password {
+    display: flex;
+    justify-content: center;
+}
+.passwordinput {
+    width: 450px;
+    height: 40px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.438);
+    padding: 8px;
+}
+.passwordinput:focus-within {
+    outline: 2px solid rgb(0, 153, 255);
+    outline-offset: 2px;
+}
+.forgot {
+    margin-left: 20px;
+    margin-top: 5px;
+    font-size: 13px;
+}
+.login {
+    display: flex;
+    justify-content: center;
+}
+.loginbutton {
+    width: 450px;
+    height: 45px;
+    margin-top: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;;
+    background-color: rgba(0, 0, 0, 0.678);
+    border: 1px solid rgba(0, 0, 0, 0.384);
+    transition: background-color 0.3s, border-color 0.3s; /* Add this line */
+}
+.loginbutton:hover {
+    background-color: rgba(0, 0, 0, 0.836);
+}
+.links {
+    display: flex;
+    justify-content: space-evenly;
+    width: 180px;
+    margin-left: 15px;
+    margin-top: 25px;
+}
+.links a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.514);
+}
+.links a:hover {
+    text-decoration: underline;
+}
